@@ -42,7 +42,7 @@ serde-transcode = "1.1"
 serde_json = "1.0.138"
 
 [target.'cfg(not(any(target_arch = "wasm32", target_os = "wasi")))'.dev-dependencies]
-codspeed-criterion-compat = "4.3.0"
+codspeed-criterion-compat = "6.1.0"
 
 [[bench]]
 harness = false
